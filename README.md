@@ -1,3 +1,6 @@
+
+<h3>Get REPAIN at the main branch here: https://github.com/MrChamiks/REPAIN</h3>
+
 <p align="center"><img src="work/mods/repain_logo.png" width="720" alt="REPAIN"></p>
 
 <p align="center"><b>PAIN (PS3) statically recompiled to native Windows x64</b><br>
